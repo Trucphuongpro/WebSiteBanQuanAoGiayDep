@@ -1,0 +1,423 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Mainpage.Master.cs" Inherits="project1.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Content/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" 
+    integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <section class="myHeader">
+                <div class="container py-3">
+                    <div class="row">
+                        <div class="col-md-3 ">
+                            <asp:HyperLink ID="hpl_reload" runat="server" NavigateUrl="~/Mainpage.aspx">
+                                <img src="https://bizweb.dktcdn.net/100/429/689/themes/869367/assets/logo.png?1705909623213" class="img-fluid" alt="">
+                            </asp:HyperLink>
+                            
+                        </div>
+                        <div class="col-md-4">
+                            <div class="input-group mb-3">
+                                
+                                <asp:TextBox type="text" runat="server" ID="txt_timkiem" class="form-control" placeholder="Tìm kiếm sản phẩm..." aria-label="Tìm kiếm sản phẩm..." aria-describedby="basic-addon2"></asp:TextBox>
+                                
+                                <asp:LinkButton ID="btn_find" class="input-group-text"  Font-Underline="false" runat="server" OnClick="btn_find_click">
+                                     <i class="fa-solid fa-magnifying-glass"></i>
+                                </asp:LinkButton>
+                                <script type="text/javascript">
+                                    document.onkeydown = function (e) {
+                                        if (e.key === 'Enter') {
+                                            e.preventDefault(); 
+                                            document.getElementById('<%= btn_find.ClientID %>').click(); 
+                                        }
+                                    };
+                                </script>
+                                
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="row">
+                                <div class="col">
+                                    <div class="row">
+                                        <div class="col-3 ">
+                                            <div class="fs-3 text-danger">
+                                                <i class="fa-solid fa-phone "></i>
+                                            </div>
+                                        </div>
+                                        <div class="col-9 fs-6">
+                                            Tư vấn<br>
+                                            <strong class="text-danger">0865018731</strong>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="row">
+                                        <div class="col-3 ">
+                                            <div class="fs-3 text-danger">
+                                                <i class="fa-regular fa-circle-user"></i>
+                                            </div>
+                                        </div>
+                                        <div class="col-9 fs-6">
+                                            Xin chào<br>
+                                            <asp:HyperLink runat="server" ID="link_to_login" class="nav-link" href="Login.aspx"> 
+                                                <asp:Label ID="txt_login" CssClass="text-danger" runat="server" Font-Bold="true"  Text="Đăng nhập" ></asp:Label>
+        
+                                            </asp:HyperLink>
+                                            
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="col-md-2">
+                            <div class="row">
+                                <div class="col">
+                                    <a href="#" class="position-relative">
+                                        <span class="fs-3"><i class="fa-regular fa-heart text-danger"></i></span>
+                                        
+                                    </a>
+                                </div>
+                                <div class="col">
+                                    <a href="#" class="position-relative">
+<%--                                        <asp:LinkButton ID="btn_giohang" class="fs-3" runat="server" ><i class="fa-solid fa-bag-shopping text-danger" OnClick="btn_giohang_click"></i></asp:LinkButton>--%>
+                                        <%--<span class="fs-3"><i class="fa-solid fa-bag-shopping text-danger"></i></span>--%>
+                                        <asp:LinkButton ID="LinkButton1" class="fs-3" runat="server" OnClick="btn_giohang_click">
+                                        <i class="fa-solid fa-bag-shopping text-danger"></i>
+                                        </asp:LinkButton>
+                                    </a>
+                                </div>
+                                <div class="col">
+                                    <a href="#" class="position-relative">
+                                        <span class="fs-3"><i class="fa-solid fa-code-compare text-danger"></i></span>
+                                        
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="myMenu bg-danger">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-3">
+                            <div class="py-3 text-light">Danh mục sản phẩm</div>
+                        </div>
+                        <div class="col-9">
+                            <nav class="navbar navbar-expand-lg navbar-light bg-danger">
+                                <div class="container-fluid">
+
+
+                                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                                            <li class="nav-item">
+                                                <asp:HyperLink ID="hpl_trangchu" CssClass="nav-link text-white" NavigateUrl="~/Mainpage.aspx"  runat="server">Trang chủ</asp:HyperLink>
+                                                
+                                            </li>
+                                            <li class="nav-item">
+                                                <a class="nav-link active text-white" aria-current="page" href="#">Giới thiệu</a>
+                                            </li>
+                                            <li class="nav-item dropdown">
+                                                <a class="nav-link dropdown-toggle text-light" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Sản phẩm
+                                                </a>
+                                                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                                    <li>
+                                                        <asp:HyperLink runat="server" ID ="hpl_quan"  class="dropdown-item" NavigateUrl="SpTheoLoai.aspx?MALOAI=LH01">Quần</asp:HyperLink>
+
+                                                    </li>
+                                                    <li>
+                                                        <hr class="dropdown-divider">
+                                                    </li>
+                                                    <li>
+                                                        <asp:HyperLink runat="server" ID="hpl_ao" class="dropdown-item" NavigateUrl="SpTheoLoai.aspx?MALOAI=LH02">Áo</asp:HyperLink>
+
+                                                    </li>
+                                                    <li>
+                                                        <hr class="dropdown-divider">
+                                                    </li>
+                                                    <li>
+                                                        <asp:HyperLink runat="server" ID="hpl_giay" class="dropdown-item" NavigateUrl="SpTheoLoai.aspx?MALOAI=LH03">Giày</asp:HyperLink>
+                                                    </li>
+                                                    <li>
+                                                        <hr class="dropdown-divider" />
+                                                    </li>
+                                                    <li>
+                                                        <asp:HyperLink runat="server" ID="hpl_dep" class="dropdown-item" NavigateUrl="SpTheoLoai.aspx?MALOAI=LH04">Dép</asp:HyperLink>
+                                                    </li>
+                                                    <li>
+                                                        <hr class="dropdown-divider">
+                                                    </li>
+                                                    <li>
+                                                        <asp:HyperLink runat="server" ID="hpl_tuisach" class="dropdown-item" NavigateUrl="SpTheoLoai.aspx?MALOAI=LH05">Túi sách</asp:HyperLink>
+                                                    </li>
+                                                    <li>
+                                                        <hr class="dropdown-divider">
+                                                    </li>
+                                                    <li>
+                                                        <asp:HyperLink runat="server" ID="hpl_thatlung" class="dropdown-item" NavigateUrl="SpTheoLoai.aspx?MALOAI=LH06">Thắt lưng</asp:HyperLink>
+
+                                                    </li>
+                                                </ul>
+                                            </li>
+                                            <li class="nav-item dropdown">
+                                                <a class="nav-link dropdown-toggle text-light" href="#" id="navbarDropdown1" role="button" data-bs-toggle="dropdown" aria-expanded="false">Tin mới nhất
+                                                </a>
+                                                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">                        
+                                                    <li><a class="dropdown-item" href="#">Bài viết</a></li>
+                                                    <li><a class="dropdown-item" href="#">Khuyến mãi</a></li>
+                                                </ul>
+
+                                                <li class="nav-item dropdown">
+                                                    <a class="nav-link dropdown-toggle text-light" href="#" id="navbarDropdown3" role="button" data-bs-toggle="dropdown" aria-expanded="false">Nam</a>
+                                                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                                    <li>
+                                                        <asp:HyperLink runat="server" ID="hpl_nam_quan" class="dropdown-item" NavigateUrl="SpTheoLoai.aspx?MALOAI=LH01&&GIOITINH=Nam">Quần</asp:HyperLink>
+
+                                                    </li>
+                                                    <li>
+                                                        <hr class="dropdown-divider">
+                                                    </li>
+                                                    <li>
+                                                        <asp:HyperLink runat="server" ID="hpl_nam_ao" class="dropdown-item" NavigateUrl="SpTheoLoai.aspx?MALOAI=LH02&&GIOITINH=Nam">Áo</asp:HyperLink>
+
+                                                    </li>
+                                                    <li>
+                                                        <hr class="dropdown-divider">
+                                                    </li>
+                                                    <li>
+                                                        <asp:HyperLink runat="server" ID="hpl_nam_giay" class="dropdown-item" NavigateUrl="SpTheoLoai.aspx?MALOAI=LH03&&GIOITINH=Nam">Giày</asp:HyperLink>
+                                                    </li>
+                                                    <li>
+                                                        <hr class="dropdown-divider" />
+                                                    </li>
+                                                    <li>
+                                                        <asp:HyperLink runat="server" ID="hpl_nam_dep" class="dropdown-item" NavigateUrl="SpTheoLoai.aspx?MALOAI=LH04&&GIOITINH=Nam">Dép</asp:HyperLink>
+                                                    </li>
+                                                    <li>
+                                                        <hr class="dropdown-divider">
+                                                    </li>
+                                                    <li>
+                                                        <asp:HyperLink runat="server" ID="hpl_nam_tuisach" class="dropdown-item" NavigateUrl="SpTheoLoai.aspx?MALOAI=LH05&&GIOITINH=Nam">Túi sách</asp:HyperLink>
+                                                    </li>
+                                                    <li>
+                                                        <hr class="dropdown-divider">
+                                                    </li>
+                                                    <li>
+                                                        <asp:HyperLink runat="server" ID="hpl_nam_thatlung" class="dropdown-item" NavigateUrl="SpTheoLoai.aspx?MALOAI=LH06&&GIOITINH=Nam">Thắt lưng</asp:HyperLink>
+
+                                                    </li>
+                                                </ul>
+                                                </li>
+                                            <li class="nav-item dropdown">
+                                                <a class="nav-link dropdown-toggle text-light" href="#" id="navbarDropdown4" role="button" data-bs-toggle="dropdown" aria-expanded="false">Nữ</a>
+                                                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                                    <li>
+                                                        <asp:HyperLink runat="server" ID="hpl_nu_quan" class="dropdown-item" NavigateUrl="SpTheoLoai.aspx?MALOAI=LH01&&GIOITINH=Nữ">Quần</asp:HyperLink>
+
+                                                    </li>
+                                                    <li>
+                                                        <hr class="dropdown-divider">
+                                                    </li>
+                                                    <li>
+                                                        <asp:HyperLink runat="server" ID="hpl_nu_ao" class="dropdown-item" NavigateUrl="SpTheoLoai.aspx?MALOAI=LH02&&GIOITINH=Nữ">Áo</asp:HyperLink>
+
+                                                    </li>
+                                                    <li>
+                                                        <hr class="dropdown-divider">
+                                                    </li>
+                                                    <li>
+                                                        <asp:HyperLink runat="server" ID="hpl_nu_giay" class="dropdown-item" NavigateUrl="SpTheoLoai.aspx?MALOAI=LH03&&GIOITINH=Nữ">Giày</asp:HyperLink>
+                                                    </li>
+                                                    <li>
+                                                        <hr class="dropdown-divider" />
+                                                    </li>
+                                                    <li>
+                                                        <asp:HyperLink runat="server" ID="hpl_nu_dep" class="dropdown-item" NavigateUrl="SpTheoLoai.aspx?MALOAI=LH04&&GIOITINH=Nữ">Dép</asp:HyperLink>
+                                                    </li>
+                                                    <li>
+                                                        <hr class="dropdown-divider">
+                                                    </li>
+                                                    <li>
+                                                        <asp:HyperLink runat="server" ID="hpl_nu_tuisach" class="dropdown-item" NavigateUrl="SpTheoLoai.aspx?MALOAI=LH05&&GIOITINH=Nữ">Túi sách</asp:HyperLink>
+                                                    </li>
+                                                    <li>
+                                                        <hr class="dropdown-divider">
+                                                    </li>
+                                                    <li>
+                                                        <asp:HyperLink runat="server" ID="hpl_nu_thatlung" class="dropdown-item" NavigateUrl="SpTheoLoai.aspx?MALOAI=LH06&&GIOITINH=Nữ">Thắt lưng</asp:HyperLink>
+
+                                                    </li>
+                                                </ul>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a class="nav-link text-white" href="#">Liên hệ</a>
+                                            </li>
+                                        </ul>
+
+                                    </div>
+                                </div>
+                            </nav>
+                        </div>
+                    </div>
+
+                </div>
+    </section>
+           <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+            <section class="myFooter bg-dark py-4 text-light" >
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3">
+                    <h4>VĂN PHÒNG GIAO DỊCH</h4>
+                    <ul class="list-menu" ">
+						
+						<li class="li_menu  "><a href="/" title="Trang chủ">Trang chủ</a></li>
+						
+						<li class="li_menu "><a href="/gioi-thieu" title="Giới thiệu">Giới thiệu</a></li>
+						
+						<li class="li_menu "><a href="/collections/all" title="Sản phẩm">Sản phẩm</a></li>
+						
+						<li class="li_menu "><a href="/tin-moi-nhat" title="Tin mới nhất">Tin mới nhất</a></li>
+						
+						<li class="li_menu "><a href="/cau-hoi-thuong-gap" title="Câu hỏi thường gặp">Câu hỏi thường gặp</a></li>
+						
+						<li class="li_menu "><a href="/tuyen-dung" title="Tuyển dụng">Tuyển dụng</a></li>
+						
+						<li class="li_menu "><a href="/lien-he" title="Liên hệ">Liên hệ</a></li>
+						
+					</ul>
+                </div>
+                <div class="col-md-3">
+                    <h4>VỀ CHÚNG TÔI</h4>
+                    <ul class="list-menu">
+						
+						<li class="li_menu  "><a href="/" title="Trang chủ">Trang chủ</a></li>
+						
+						<li class="li_menu "><a href="/gioi-thieu" title="Giới thiệu">Giới thiệu</a></li>
+						
+						<li class="li_menu "><a href="/collections/all" title="Sản phẩm">Sản phẩm</a></li>
+						
+						<li class="li_menu "><a href="/tin-moi-nhat" title="Tin mới nhất">Tin mới nhất</a></li>
+						
+						<li class="li_menu "><a href="/cau-hoi-thuong-gap" title="Câu hỏi thường gặp">Câu hỏi thường gặp</a></li>
+						
+						<li class="li_menu"><a href="/tuyen-dung" title="Tuyển dụng">Tuyển dụng</a></li>
+						
+						<li class="li_menu "><a href="/lien-he" title="Liên hệ">Liên hệ</a></li>
+						
+					</ul>
+                </div>
+                <div class="col-md-3">
+                    <h4>CHÍNH SÁCH BÁN HÀNG</h4>
+                    <ul class="list-menu">
+						
+						<li class="li_menu "><a href="/" title="Trang chủ">Trang chủ</a></li>
+						
+						<li class="li_menu "><a href="/gioi-thieu" title="Giới thiệu">Giới thiệu</a></li>
+						
+						<li class="li_menu "><a href="/collections/all" title="Sản phẩm">Sản phẩm</a></li>
+						
+						<li class="li_menu "><a href="/tin-moi-nhat" title="Tin mới nhất">Tin mới nhất</a></li>
+						
+						<li class="li_menu "><a href="/cau-hoi-thuong-gap" title="Câu hỏi thường gặp">Câu hỏi thường gặp</a></li>
+						
+						<li class="li_menu "><a href="/tuyen-dung" title="Tuyển dụng">Tuyển dụng</a></li>
+						
+						<li class="li_menu "><a href="/lien-he" title="Liên hệ">Liên hệ</a></li>
+						
+					</ul>
+                </div>
+                    
+                <div class="col-md-3">
+                    <h4>THEO DÕI CHÚNG TÔI</h4>
+                    <ul class="list-menu ">
+						
+						<li class="li_menu "><a href="/" title="Trang chủ">Trang chủ</a></li>
+						
+						<li class="li_menu "><a href="/gioi-thieu" title="Giới thiệu">Giới thiệu</a></li>
+						
+						<li class="li_menu "><a href="/collections/all" title="Sản phẩm">Sản phẩm</a></li>
+						
+						<li class="li_menu "><a href="/tin-moi-nhat" title="Tin mới nhất">Tin mới nhất</a></li>
+						
+						<li class="li_menu "><a href="/cau-hoi-thuong-gap" title="Câu hỏi thường gặp">Câu hỏi thường gặp</a></li>
+						
+						<li class="li_menu "><a href="/tuyen-dung" title="Tuyển dụng">Tuyển dụng</a></li>
+						
+						<li class="li_menu "><a href="/lien-he" title="Liên hệ">Liên hệ</a></li>
+						
+					</ul>
+                </div>
+            </div>
+            <hr>
+            <div class="row">
+                <div class="col-md-6">
+					<h4 class="title-menu">
+						<span>
+							Thiên đường mua sắm Poco Mart
+						</span>
+					</h4>
+					<br>
+					<p class="m-0">Copyright@ 2021 Công ty cổ phần thương mại Poco Mart</p>
+					<p class="m-0">Chứng nhận ĐKKD số: 0388282938 do sở KH &amp; ĐT TP.Hà Nội cấp</p>
+					<p class="m-0">Địa chỉ: Tòa nhà Ladeco 266 Đội Cấn, Ba Đình, Hà Nội</p>
+					<p class="m-0">Điện thoại: <a class="fone" href="tel:19006750">19006750</a> 
+						- Email: <a href="mailto:support@sapo.vn">support@sapo.vn</a><p>
+					
+				</div>
+                <div class="col-md-6">
+                    <h4>Nhận tin khuyến mãi</h4><br>
+                    <div class="input-group mb-3">
+                        <input type="text" class="form-control" placeholder="Nhập Email của bạn" aria-label="Recipient's username" aria-describedby="basic-addon2">
+                        <span class="input-group-text bg-danger text-light" id="basic-addon2">Đăng ký</span>
+                      </div>
+                      <span class="box50 border border-danger mr-3">
+                        <i class="fa-brands fa-facebook"></i>
+                      </span>
+                      <span class="box50 border border-danger mr-3">
+                        <i class="fa-brands fa-youtube"></i>
+                      </span>
+                      <span class="box50 border border-danger mr-3">
+                        <i class="fa-brands fa-twitter"></i>
+                      </span>
+                      <span class="box50 border border-danger mr-3">
+                        <i class="fa-brands fa-google"></i>
+                      </span>
+                </div>
+            </div>
+            <hr>     
+            <div class="row">
+                <div class="col-md-6">
+                    <p>Bản quyền thuộc về Ego Creative Cung cấp bởi Sapo</p>
+                </div>
+                <div class="col-md-6">
+                    <div class="row">
+                        <div class="col m-0 p-0">Trang chủ</div>
+                        <div class="col m-0 p-0">Giới thiệu</div>
+                        <div class="col m-0 p-0">Sản phẩm</div>
+                        <div class="col m-0 p-0">Tin mới nhất</div>
+                        <div class="col m-0 p-0">Câu hỏi thường gặp</div>
+                        
+                    </div>
+                    
+                </div>
+
+            </div>
+        </div>
+    </section>                 
+        </div>
+    </form>
+     <script src="Scripts/bootstrap.bundle.min.js"></script>
+</body>
+</html>

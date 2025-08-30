@@ -1,0 +1,396 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\mainmanageusers.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|solutionrelative:project1\\mainmanageusers.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|c:\\users\\sang\\source\\repos\\danhom8\\project1\\project1\\cart.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|solutionrelative:project1\\cart.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\cart.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|solutionrelative:project1\\cart.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\findresults.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|solutionrelative:project1\\findresults.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\findresults.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|solutionrelative:project1\\findresults.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\productdetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|solutionrelative:project1\\productdetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\productdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|solutionrelative:project1\\productdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\sptheoloai.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|solutionrelative:project1\\sptheoloai.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\sptheoloai.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|solutionrelative:project1\\sptheoloai.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\mainmanageproducts.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|solutionrelative:project1\\mainmanageproducts.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\mainmanageproducts.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|solutionrelative:project1\\mainmanageproducts.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\mainpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|solutionrelative:project1\\mainpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\mainpage.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|solutionrelative:project1\\mainpage.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\mainpage.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|solutionrelative:project1\\mainpage.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\mainpage.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|solutionrelative:project1\\mainpage.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\signup.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|solutionrelative:project1\\signup.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\signup.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|solutionrelative:project1\\signup.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|solutionrelative:project1\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|solutionrelative:project1\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\mainmanage.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|solutionrelative:project1\\mainmanage.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_SANG_DOWNLOADS_PROJECT1_PROJECT1_PROJECT1_APP_DATA_MYDATA.MDF/True/SqlTable/dbo.USER.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\ketnoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA6E0532-AAAB-4696-9F34-DAB36712AFB2}|project1\\project1.csproj|solutionrelative:project1\\ketnoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cart.aspx",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\Cart.aspx",
+              "RelativeDocumentMoniker": "project1\\Cart.aspx",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\Cart.aspx",
+              "RelativeToolTip": "project1\\Cart.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-05-12T07:29:45.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FindResults.aspx",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\FindResults.aspx",
+              "RelativeDocumentMoniker": "project1\\FindResults.aspx",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\FindResults.aspx",
+              "RelativeToolTip": "project1\\FindResults.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-05-12T07:18:16.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductDetails.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\ProductDetails.aspx.cs",
+              "RelativeDocumentMoniker": "project1\\ProductDetails.aspx.cs",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\ProductDetails.aspx.cs",
+              "RelativeToolTip": "project1\\ProductDetails.aspx.cs",
+              "ViewState": "AQIAAC8AAAAAAAAAAAAswEUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T07:08:52.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SpTheoLoai.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\SpTheoLoai.aspx.cs",
+              "RelativeDocumentMoniker": "project1\\SpTheoLoai.aspx.cs",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\SpTheoLoai.aspx.cs",
+              "RelativeToolTip": "project1\\SpTheoLoai.aspx.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAswCAAAABFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T06:54:01.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainManageUsers.aspx",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\MainManageUsers.aspx",
+              "RelativeDocumentMoniker": "project1\\MainManageUsers.aspx",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\MainManageUsers.aspx",
+              "RelativeToolTip": "project1\\MainManageUsers.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-05-12T06:52:23.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FindResults.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\FindResults.aspx.cs",
+              "RelativeDocumentMoniker": "project1\\FindResults.aspx.cs",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\FindResults.aspx.cs",
+              "RelativeToolTip": "project1\\FindResults.aspx.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAowBkAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T07:21:17.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Cart.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\Cart.aspx.cs",
+              "RelativeDocumentMoniker": "project1\\Cart.aspx.cs",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\Cart.aspx.cs",
+              "RelativeToolTip": "project1\\Cart.aspx.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAswDwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T07:32:28.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SpTheoLoai.aspx",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\SpTheoLoai.aspx",
+              "RelativeDocumentMoniker": "project1\\SpTheoLoai.aspx",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\SpTheoLoai.aspx",
+              "RelativeToolTip": "project1\\SpTheoLoai.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-05-12T06:53:07.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainManageProducts.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\MainManageProducts.aspx.cs",
+              "RelativeDocumentMoniker": "project1\\MainManageProducts.aspx.cs",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\MainManageProducts.aspx.cs",
+              "RelativeToolTip": "project1\\MainManageProducts.aspx.cs",
+              "ViewState": "AQIAAEgAAAAAAAAAAAAowAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T06:52:06.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Mainpage.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\Mainpage.aspx.cs",
+              "RelativeDocumentMoniker": "project1\\Mainpage.aspx.cs",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\Mainpage.aspx.cs",
+              "RelativeToolTip": "project1\\Mainpage.aspx.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T06:46:45.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductDetails.aspx",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\ProductDetails.aspx",
+              "RelativeDocumentMoniker": "project1\\ProductDetails.aspx",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\ProductDetails.aspx",
+              "RelativeToolTip": "project1\\ProductDetails.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-05-07T15:43:44.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Mainpage.Master.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\Mainpage.Master.cs",
+              "RelativeDocumentMoniker": "project1\\Mainpage.Master.cs",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\Mainpage.Master.cs",
+              "RelativeToolTip": "project1\\Mainpage.Master.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAADkAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T06:36:38.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Mainpage.aspx",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\Mainpage.aspx",
+              "RelativeDocumentMoniker": "project1\\Mainpage.aspx",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\Mainpage.aspx",
+              "RelativeToolTip": "project1\\Mainpage.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-05-12T06:13:22.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Mainpage.Master",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\Mainpage.Master",
+              "RelativeDocumentMoniker": "project1\\Mainpage.Master",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\Mainpage.Master",
+              "RelativeToolTip": "project1\\Mainpage.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-05-12T04:18:35.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainManageProducts.aspx",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\MainManageProducts.aspx",
+              "RelativeDocumentMoniker": "project1\\MainManageProducts.aspx",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\MainManageProducts.aspx",
+              "RelativeToolTip": "project1\\MainManageProducts.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-05-12T03:38:03.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SignUp.aspx",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\SignUp.aspx",
+              "RelativeDocumentMoniker": "project1\\SignUp.aspx",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\SignUp.aspx",
+              "RelativeToolTip": "project1\\SignUp.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-05-12T03:50:29.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SignUp.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\SignUp.aspx.cs",
+              "RelativeDocumentMoniker": "project1\\SignUp.aspx.cs",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\SignUp.aspx.cs",
+              "RelativeToolTip": "project1\\SignUp.aspx.cs",
+              "ViewState": "AQIAAFYAAAAAAAAAAAAwwG0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T03:57:30.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "project1\\Login.aspx.cs",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\Login.aspx.cs",
+              "RelativeToolTip": "project1\\Login.aspx.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAAYwDQAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T03:47:54.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "dbo.USER [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_SANG_DOWNLOADS_PROJECT1_PROJECT1_PROJECT1_APP_DATA_MYDATA.MDF/True/SqlTable/dbo.USER.sql",
+              "ToolTip": "dbo.USER [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-05-12T03:37:23.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MainManage.Master",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\MainManage.Master",
+              "RelativeDocumentMoniker": "project1\\MainManage.Master",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\MainManage.Master",
+              "RelativeToolTip": "project1\\MainManage.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-05-07T15:48:06.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\Login.aspx",
+              "RelativeDocumentMoniker": "project1\\Login.aspx",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\Login.aspx",
+              "RelativeToolTip": "project1\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-05-07T15:43:40.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "KetNoi.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\KetNoi.cs",
+              "RelativeDocumentMoniker": "project1\\KetNoi.cs",
+              "ToolTip": "C:\\Users\\Sang\\source\\repos\\DANHOM8\\project1\\project1\\KetNoi.cs",
+              "RelativeToolTip": "project1\\KetNoi.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAADAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T15:42:15.319Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

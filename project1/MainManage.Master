@@ -1,0 +1,54 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="MainManage.master.cs" Inherits="project1.MainManage" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Content/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" 
+    integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <section class="myMenu bg-danger">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12">
+                            <nav class="navbar navbar-expand-lg navbar-light bg-danger">
+                                <div class="container-fluid">
+                                    <div class="collapse navbar-collapse d-flex justify-content-center" id="navbarSupportedContent">
+                                        <ul class="navbar-nav mb-2 mb-lg-0">
+                                            <li class="nav-item">
+                                                <a class="nav-link text-white" href="Mainpage.aspx">Trang chủ</a>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a class="nav-link text-white" href="MainManageProducts.aspx">Sản phẩm</a>
+                                            </li>
+
+                                            <li class="nav-item">
+                                                <a class="nav-link text-white" href="MainManageUsers.aspx">Tài khoản</a>
+                                            </li>
+
+
+                                        </ul>
+                                    </div>
+                                </div>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+        <script src="Scripts/bootstrap.bundle.min.js"></script>
+    </form>
+</body>
+</html>
